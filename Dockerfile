@@ -7,8 +7,6 @@ RUN npm ci
 
 COPY tsconfig.json ./
 COPY src ./src
-COPY .cache ./.cache
-COPY .env ./.env
 
 RUN npm run build
 
